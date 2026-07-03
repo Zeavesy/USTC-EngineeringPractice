@@ -1,0 +1,6 @@
+# 微调环境依赖 (RTX 4060 + CUDA 12.x)
+# 安装: pip install -r requirements.txt
+
+ultralytics>=8.2.0
+torch>=2.0.0
+torchvision>=0.15.0
